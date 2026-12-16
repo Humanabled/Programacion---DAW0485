@@ -1,0 +1,14 @@
+C:\Clase DAW\Programacion - DAW0485\bin\Debug\net10.0\Programacion - DAW0485.exe
+C:\Clase DAW\Programacion - DAW0485\bin\Debug\net10.0\Programacion - DAW0485.deps.json
+C:\Clase DAW\Programacion - DAW0485\bin\Debug\net10.0\Programacion - DAW0485.runtimeconfig.json
+C:\Clase DAW\Programacion - DAW0485\bin\Debug\net10.0\Programacion - DAW0485.dll
+C:\Clase DAW\Programacion - DAW0485\bin\Debug\net10.0\Programacion - DAW0485.pdb
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.GeneratedMSBuildEditorConfig.editorconfig
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.AssemblyInfoInputs.cache
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.AssemblyInfo.cs
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.csproj.CoreCompileInputs.cache
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.dll
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\refint\Programacion - DAW0485.dll
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.pdb
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\Programacion - DAW0485.genruntimeconfig.cache
+C:\Clase DAW\Programacion - DAW0485\obj\Debug\net10.0\ref\Programacion - DAW0485.dll
